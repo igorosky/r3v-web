@@ -1,10 +1,14 @@
 {
   "name": "@r3v/web",
   "version": "0.1.0",
+  "license": "MIT",
+  "author": "Igor Zaworski",
+  "contributors": ["Dominik Kołodziej"],
   "description": "Headless browser viewer for R3V renderer output",
   "type": "module",
   "files": [
     "dist",
+    "LICENSE",
     "README.md"
   ],
   "types": "./dist/index.d.ts",

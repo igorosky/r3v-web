@@ -157,3 +157,7 @@ Commits follow [Conventional Commits](https://www.conventionalcommits.org/)
 | [r3v-renderer](https://github.com/igorosky/r3v-renderer) | Headless renderer for the voxel map and robot models |
 | [r3v-ros](https://github.com/igorosky/r3v-ros) | ROS 2 nodes that put both together and publish images |
 | **r3v-web** | Browser viewer for the rendered stream (this repository) |
+
+## License
+
+MIT, see [LICENSE](LICENSE).
